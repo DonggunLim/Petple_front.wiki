@@ -102,6 +102,7 @@ async getPosts(req, res, next) {
 원인을 찾아보니, tanstack-query에서 queryKey가 변경될 때마다 자동으로 리패치를 수행하기 때문에 중복 요청이 발생했던 것이었습니다. 추가로 조사해보니, useInfiniteQuery는 내부적으로 getNextPageParams를 이용해 페이지 정보를 관리하므로, queryKey에 별도로 페이지 정보를 포함할 필요가 없다는 점을 확인했습니다.
 
 ```javascript
+// utiles.js
 export const getPostQueryKey = (page: number) => {
     return ["posts", [number.toString()]];
 } 
