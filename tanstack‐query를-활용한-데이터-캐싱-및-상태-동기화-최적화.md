@@ -15,11 +15,9 @@ const { data: post } = useSuspenseQuery({
 ```
 <br>
 <br>
-<br>
 
 ***
 
-<br>
 <br>
 <br>
 
