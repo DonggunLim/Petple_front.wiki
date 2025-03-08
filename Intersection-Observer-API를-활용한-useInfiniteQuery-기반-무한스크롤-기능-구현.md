@@ -97,6 +97,7 @@ async getPosts(req, res, next) {
 ```
 
 [추가적으로 시도해본것]
+
 현재 useInfiniteQuery의 키가 posts만 등록되어 있어, 페이지네이션 정보를 queryKey에 추가하여 데이터 캐싱과 패칭을 최적화하려고 했습니다. 이를 위해 함수를 만들어 queryKey를 동적으로 생성했지만, 첫 번째 데이터 패칭 이후 추가 데이터 패칭 시 첫 번째 페이지의 데이터가 다시 패칭되는 문제가 발생했습니다.
 
 원인을 찾아보니, tanstack-query에서 queryKey가 변경될 때마다 자동으로 리패치를 수행하기 때문에 중복 요청이 발생했던 것이었습니다. 추가로 조사해보니, useInfiniteQuery는 내부적으로 getNextPageParams를 이용해 페이지 정보를 관리하므로, queryKey에 별도로 페이지 정보를 포함할 필요가 없다는 점을 확인했습니다.
