@@ -98,13 +98,8 @@ Toast 컴포넌트의 상태 관리는 `Context API`가 아닌 **`zustand`를 �
 const App = () => {
   return (
     <QueryClientProvider client={queryClient}>
-      <HelmetProvider>
-        <Routes />
-      </HelmetProvider>
+      ...
       <ToastContainer />
-      {import.meta.env.MODE === "development" && (
-        <ReactQueryDevtools initialIsOpen={false} />
-      )}
     </QueryClientProvider>
   );
 };
