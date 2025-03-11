@@ -223,12 +223,18 @@ proxy_set_header Upgrade $http_upgrade; 클라이언트의 WebSocket 업그레�
 
 proxy_set_header Connection "upgrade"; 연결을 WebSocket으로 전환 요청.
 
+![image](https://github.com/user-attachments/assets/06fe50ab-bfca-40dc-9e7d-bdd9ea7a922b)
+
+
+
 [frontEnd]
+
 https://github.com/DonggunLim/Petple_front/blob/main/src/pages/PetFriends/index.tsx
 
 https://github.com/DonggunLim/Petple_front/tree/main/src/pages/Chat
 
 [backEnd]
+
 https://github.com/DonggunLim/Petple_back/tree/main/src/socket
 
 https://github.com/DonggunLim/Petple_back/tree/main/src/controllers/chat
