@@ -217,5 +217,19 @@ location /socket.io/ {
 }
 
 ```
-proxy_http_version 1.1; WebSocket 통신 프로토콜 전환을 위해 1.1로 설정
-proxy_set_header Upgrade $http_upgrade; 초기 HTTP 연결을 WebSocket 통신 프로토콜로 업그레드하기위해 설정
+proxy_http_version 1.1; WebSocket 통신 프로토콜 전환을 위해 1.1로 설정.
+
+proxy_set_header Upgrade $http_upgrade; 클라이언트의 WebSocket 업그레이드 요청을 서버에 전달.
+
+proxy_set_header Connection "upgrade"; 연결을 WebSocket으로 전환 요청.
+
+[frontEnd]
+https://github.com/DonggunLim/Petple_front/blob/main/src/pages/PetFriends/index.tsx
+
+https://github.com/DonggunLim/Petple_front/tree/main/src/pages/Chat
+
+[backEnd]
+https://github.com/DonggunLim/Petple_back/tree/main/src/socket
+
+https://github.com/DonggunLim/Petple_back/tree/main/src/controllers/chat
+
