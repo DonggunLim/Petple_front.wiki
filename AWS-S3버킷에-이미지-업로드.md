@@ -1,4 +1,4 @@
-### PresignedURL 적용
+## PresignedURL 적용
 
 Petple에서는 이미지를 AWS S3 버킷에 저장할 때 보안을 강화하기 위해 presigned URL 방식을 사용하고 있습니다. 
 
