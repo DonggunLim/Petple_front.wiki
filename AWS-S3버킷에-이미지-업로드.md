@@ -1,4 +1,4 @@
-## PresignedURL 적용
+## [PresignedURL 적용]
 
 Petple에서는 이미지를 AWS S3 버킷에 저장할 때 보안을 강화하기 위해 presigned URL 방식을 사용하고 있습니다. 
 
@@ -155,7 +155,7 @@ const resizedImage = await Sharp(originalImage.Body)
 ```
 
 
-### 결과 
+## [결과] 
 리사이즈 전
 ![image](https://github.com/user-attachments/assets/b513dbc2-c0c8-4658-a92e-bed249bd0c07)
 리사이즈 후
